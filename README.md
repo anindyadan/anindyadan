@@ -17,8 +17,8 @@ First-year **B.Tech CSE (AI & ML) '30** student at **SRMIST, Chennai** — build
 
 ## Repositories
 
-- **[learning-cpp](https://github.com/anindyadan2006-code/learning-cpp)** *(Public, C++)* — My active C++ fundamentals track, including a menu-driven console banking app.
-- **[c-programming-journey](https://github.com/anindyadan2006-code/c-programming-journey)** *(Currently Private, C)* — 67 curated, deduplicated C programs organized across 8 topic folders (control flow → structs, file I/O & mini-projects) with a full [work log](https://github.com/anindyadan2006-code/c-programming-journey/blob/main/WORK_LOG.md).
+- **[learning-cpp](https://github.com/anindyadan/learning-cpp)** *(Public, C++)* — My active C++ fundamentals track, including a menu-driven console banking app.
+- **[c-programming-journey](https://github.com/anindyadan/c-programming-journey)** *(Currently Private, C)* — 67 curated, deduplicated C programs organized across 8 topic folders (control flow → structs, file I/O & mini-projects) with a full [work log](https://github.com/anindyadan/c-programming-journey/blob/main/WORK_LOG.md).
 
 ## Current Stack
 
